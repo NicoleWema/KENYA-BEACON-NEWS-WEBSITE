@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="Kenya Beacon News - The Light of Reliable News. Independent media platform delivering accurate, timely, and credible news across Kenya and beyond.">
+    <meta name="author" content="Sheilla Wendy Mwango">
+    <title>Kenya Beacon News | The Light of Reliable News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #ffffff;
+            color: #1a1a1a;
+            line-height: 1.5;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        :root {
+            --black: #000000;
+            --red: #d32f2f;
+            --white: #ffffff;
+            --gray-dark: #2c2c2c;
+            --gray-medium: #5a5a5a;
+            --gray-light: #f5f5f5;
+            --gray-border: #e0e0e0;
+            --youtube: #FF0000;
+            --facebook: #1877F2;
+            --instagram: #E4405F;
+            --twitter: #1DA1F2;
+            --whatsapp: #25D366;
+            --tiktok: #010101;
+            --email: #D44638;
+            --phone: #4CAF50;
+            --website: #3b82f6;
+        }
+
+        /* Container - Full Width Responsive */
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        @media (max-width: 1200px) {
+            .container { padding: 0 25px; }
+        }
+        @media (max-width: 992px) {
+            .container { padding: 0 20px; }
+        }
+        @media (max-width: 768px) {
+            .container { padding: 0 15px; }
+        }
+
+        /* Main Header */
+        .main-header {
+            background: var(--white);
+            padding: 40px 0 30px;
+            text-align: center;
+            border-bottom: 1px solid var(--gray-border);
+        }
+
+        @media (max-width: 768px) {
+            .main-header { padding: 25px 0 20px; }
+        }
+
+        .logo {
+            background: var(--black);
+            padding: 15px 45px;
+            display: inline-block;
+        }
+
+        @media (max-width: 768px) {
+            .logo { padding: 12px 30px; }
+        }
+        @media (max-width: 480px) {
+            .logo { padding: 8px 20px; }
+        }
+
+        .logo h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--white);
+        }
+
+        @media (max-width: 768px) {
+            .logo h1 { font-size: 1.8rem; }
+        }
+        @media (max-width: 480px) {
+            .logo h1 { font-size: 1.3rem; }
+        }
+
+        .logo .news-badge {
+            background: var(--red);
+            color: var(--white);
+            font-size: 0.9rem;
+            font-weight: 800;
+            padding: 4px 20px;
+            margin-top: 8px;
+            display: inline-block;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 480px) {
+            .logo .news-badge { font-size: 0.7rem; padding: 3px 12px; margin-top: 5px; }
+        }
+
+        .slogan {
+            margin-top: 12px;
+            color: var(--red);
+            font-weight: 600;
+            font-size: 1rem;
+            font-style: italic;
+        }
+
+        @media (max-width: 480px) {
+            .slogan { font-size: 0.8rem; margin-top: 8px; }
+        }
+
+        /* Navigation */
+        .nav-container {
+            background: var(--black);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-top: 2px solid var(--red);
+            width: 100%;
+        }
+
+        .nav-container .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-menu li a {
+            display: block;
+            padding: 14px 22px;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+
+        .nav-menu li a:hover,
+        .nav-menu li a.active {
+            background: var(--red);
+        }
+
+        @media (max-width: 1100px) {
+            .nav-menu li a { padding: 12px 18px; font-size: 0.8rem; }
+        }
+        @media (max-width: 900px) {
+            .nav-menu li a { padding: 10px 14px; font-size: 0.75rem; }
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background: var(--black);
+            }
+            .nav-menu.show { display: flex; }
+            .nav-container .container { justify-content: space-between; padding: 8px 15px; }
+            .nav-menu li a { text-align: center; padding: 12px; }
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn { display: block; }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f8f8f8 0%, #eeeeee 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--red);
+        }
+
+        @media (max-width: 768px) {
+            .hero { padding: 40px 15px; }
+        }
+
+        .hero h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 1.8rem; }
+        }
+        @media (max-width: 480px) {
+            .hero h2 { font-size: 1.4rem; }
+        }
+
+        .hero p {
+            font-size: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--gray-dark);
+        }
+
+        @media (max-width: 480px) {
+            .hero p { font-size: 0.9rem; }
+        }
+
+        /* Section */
+        .section {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--gray-border);
+        }
+
+        @media (max-width: 768px) {
+            .section { padding: 40px 0; }
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .section-title { font-size: 1.5rem; margin-bottom: 30px; }
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 3px;
+            background: var(--red);
+        }
+
+        /* About Grid */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; gap: 30px; }
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: var(--gray-dark);
+            line-height: 1.6;
+        }
+
+        .founder-card {
+            background: var(--black);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            color: var(--white);
+            border-left: 5px solid var(--red);
+        }
+
+        @media (max-width: 480px) {
+            .founder-card { padding: 20px; }
+        }
+
+        .founder-card i {
+            font-size: 2.8rem;
+            color: var(--red);
+            margin-bottom: 15px;
+        }
+
+        .founder-card h3 {
+            color: var(--red);
+            margin-bottom: 8px;
+            font-size: 1.4rem;
+        }
+
+        /* Horizontal Grid - 2 items per row */
+        .horizontal-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 600px) {
+            .horizontal-grid { gap: 12px; }
+        }
+
+        .horiz-card {
+            background: var(--gray-light);
+            border: 1px solid var(--gray-border);
+            border-radius: 12px;
+            padding: 14px 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .horiz-card:hover {
+            background: var(--red);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .horiz-card i {
+            font-size: 1.3rem;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .horiz-card h4 {
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        @media (max-width: 500px) {
+            .horiz-card { padding: 10px 5px; }
+            .horiz-card i { font-size: 1.1rem; }
+            .horiz-card h4 { font-size: 0.65rem; }
+        }
+
+        /* Modal */
+        .info-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.85);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .info-modal-content {
+            background: white;
+            border-radius: 24px;
+            padding: 25px;
+            max-width: 380px;
+            width: 90%;
+            text-align: center;
+        }
+
+        .info-modal-content i {
+            font-size: 2.5rem;
+            color: var(--red);
+            margin-bottom: 12px;
+        }
+
+        .info-modal-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .info-modal-content p {
+            color: var(--gray-medium);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .close-modal-btn {
+            background: var(--red);
+            color: white;
+            border: none;
+            padding: 8px 24px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* Post Form */
+        .post-form-card {
+            background: var(--gray-light);
+            border-radius: 24px;
+            padding: 25px;
+            margin-bottom: 40px;
+            border: 1px solid var(--gray-border);
+        }
+
+        @media (max-width: 768px) {
+            .post-form-card { padding: 18px; }
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 640px) {
+            .form-grid { grid-template-columns: 1fr; gap: 15px; }
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 700;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--gray-dark);
+            margin-bottom: 6px;
+        }
+
+        input, select, textarea {
+            padding: 10px 14px;
+            border: 1.5px solid var(--gray-border);
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 0.85rem;
+            background: white;
+            width: 100%;
+        }
+
+        .image-upload-area {
+            border: 2px dashed var(--gray-border);
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            background: white;
+        }
+
+        .image-upload-area i {
+            font-size: 1.5rem;
+            color: var(--red);
+        }
+
+        .image-preview {
+            margin-top: 12px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .image-preview img {
+            max-width: 100%;
+            max-height: 120px;
+            border-radius: 12px;
+        }
+
+        .remove-image {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--red);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+        }
+
+        .camera-options {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+
+        .camera-btn {
+            background: var(--black);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn {
+            padding: 10px 28px;
+            border: none;
+            border-radius: 40px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+
+        .btn-primary {
+            background: var(--red);
+            color: white;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--red);
+            color: var(--red);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        /* Filter Tags */
+        .filter-tags {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 35px;
+            flex-wrap: wrap;
+        }
+
+        .filter-tag {
+            background: var(--gray-light);
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid var(--gray-border);
+        }
+
+        @media (max-width: 600px) {
+            .filter-tag { padding: 6px 15px; font-size: 0.75rem; }
+        }
+
+        .filter-tag:hover,
+        .filter-tag.active {
+            background: var(--red);
+            color: white;
+        }
+
+        /* News Grid */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 25px;
+        }
+
+        @media (max-width: 800px) {
+            .news-grid { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+        }
+        @media (max-width: 700px) {
+            .news-grid { grid-template-columns: 1fr; }
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid var(--gray-border);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .news-image {
+            width: 100%;
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .news-image i {
+            font-size: 2.5rem;
+            color: white;
+        }
+
+        .news-content {
+            padding: 18px;
+            flex: 1;
+        }
+
+        .news-category {
+            display: inline-block;
+            background: #ffebee;
+            color: var(--red);
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+
+        .news-title {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .news-excerpt {
+            color: var(--gray-medium);
+            font-size: 0.8rem;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .news-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.65rem;
+            color: var(--gray-medium);
+            border-top: 1px solid var(--gray-border);
+            padding-top: 10px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .verification-link {
+            background: #f0f0f0;
+            padding: 6px 10px;
+            border-radius: 10px;
+            margin: 8px 0;
+            font-size: 0.65rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .engagement-stats {
+            display: flex;
+            gap: 15px;
+            margin: 10px 0;
+            padding: 8px 0;
+            border-top: 1px solid var(--gray-border);
+            border-bottom: 1px solid var(--gray-border);
+            font-size: 0.75rem;
+        }
+
+        .action-icons-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 10px 0;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .action-group {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .action-icon {
+            background: none;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 0.7rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--gray-medium);
+        }
+
+        .like-icon.liked { color: #ff69b4; }
+        .dislike-icon.disliked { color: #ff9800; }
+        .delete-icon { color: #dc3545; }
+
+        .comment-section {
+            margin-top: 10px;
+            padding-top: 8px;
+            border-top: 1px solid var(--gray-border);
+        }
+
+        .comment-input {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+
+        .comment-input input {
+            flex: 1;
+            padding: 6px 10px;
+            font-size: 0.7rem;
+        }
+
+        .comment-input button {
+            padding: 6px 12px;
+            background: var(--red);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 0.65rem;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: white;
+            padding: 50px 0 25px;
+        }
+
+        @media (max-width: 768px) {
+            footer { padding: 35px 0 20px; }
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 35px;
+        }
+
+        @media (max-width: 900px) {
+            .footer-content { grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        }
+        @media (max-width: 768px) {
+            .footer-content { grid-template-columns: 1fr; gap: 30px; text-align: center; }
+        }
+
+        .social-icons-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+            max-width: 280px;
+        }
+
+        @media (max-width: 768px) {
+            .social-icons-grid { margin: 15px auto 0; }
+        }
+
+        .social-icon-square {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 65px;
+            height: 65px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 18px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.8rem;
+        }
+
+        @media (max-width: 480px) {
+            .social-icon-square { width: 55px; height: 55px; font-size: 1.5rem; border-radius: 14px; }
+        }
+
+        /* Social Icon Colors */
+        .social-icon-square .fa-youtube { color: #FF0000; }
+        .social-icon-square .fa-tiktok { color: #25F4EE; }
+        .social-icon-square .fa-facebook-f { color: #1877F2; }
+        .social-icon-square .fa-instagram { background: linear-gradient(135deg, #f09433, #d62976, #962fbf); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .social-icon-square .fa-twitter { color: #1DA1F2; }
+        .social-icon-square .fa-whatsapp { color: #25D366; }
+        .social-icon-square .fa-globe { color: #3b82f6; }
+        .social-icon-square .fa-envelope { color: #D44638; }
+        .social-icon-square .fa-phone { color: #4CAF50; }
+
+        .social-icon-square:hover {
+            transform: translateY(-5px) scale(1.05);
+            background: rgba(255,255,255,0.2);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.75rem;
+        }
+
+        .toast-msg {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: var(--black);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            z-index: 1000;
+            transform: translateX(400px);
+            transition: transform 0.3s;
+            font-size: 0.8rem;
+        }
+
+        .toast-msg.show { transform: translateX(0); }
+    </style>
+</head>
+<body>
+    <div class="main-header">
+        <div class="logo">
+            <h1>KENYA BEACON</h1>
+            <div class="news-badge">NEWS</div>
+        </div>
+        <div class="slogan">"The Light of Reliable News."</div>
+    </div>
+
+    <div class="nav-container">
+        <div class="container">
+            <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" class="active" onclick="filterNews('all'); return false;">HOME</a></li>
+                <li><a href="#" onclick="filterNews('latest'); return false;">LATEST</a></li>
+                <li><a href="#" onclick="document.getElementById('postSection').scrollIntoView({behavior:'smooth'}); return false;">POST NEWS</a></li>
+                <li><a href="#" onclick="filterNews('opinion'); return false;">OPINION</a></li>
+                <li><a href="#" onclick="filterNews('lifestyle'); return false;">LIFESTYLE</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Kenya Beacon News</h2>
+            <p>The Light of Reliable News — delivering accurate, timely, and credible news across Kenya and beyond. Guided by integrity and professionalism, we inform, educate, and empower citizens.</p>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p><strong>Kenya Beacon News</strong> is an independent media platform delivering accurate, timely, and credible news across Kenya and beyond. Guided by integrity and professionalism, we aim to inform, educate, and empower citizens. As <strong>"The Light of Reliable News,"</strong> we shine clarity on national issues, amplify diverse voices, and uphold truth in every story.</p>
+                    <p><strong>Mission:</strong> To provide factual, balanced, and impactful journalism that informs the public and strengthens democracy in Kenya.</p>
+                    <p><strong>Vision:</strong> To become one of Kenya's most trusted and influential news platforms, recognized for credibility, innovation, and excellence in reporting.</p>
+                </div>
+                <div class="founder-card">
+                    <i class="fas fa-crown"></i>
+                    <h3>Sheilla Wendy Mwango</h3>
+                    <div style="opacity:0.8; margin-bottom:12px;">Founder & Managing Director</div>
+                    <p>Committed to truth, integrity, and excellence in journalism. Leading Kenya Beacon News with a vision to transform the media landscape in Kenya and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Types -->
+    <section class="section" id="content">
+        <div class="container">
+            <h2 class="section-title">Our Content</h2>
+            <div class="horizontal-grid" id="contentGrid"></div>
+        </div>
+    </section>
+
+    <!-- News Categories -->
+    <section class="section" id="categories">
+        <div class="container">
+            <h2 class="section-title">News Categories</h2>
+            <div class="horizontal-grid" id="categoriesGrid"></div>
+        </div>
+    </section>
+
+    <!-- Info Modal -->
+    <div id="infoModal" class="info-modal">
+        <div class="info-modal-content">
+            <i id="modalIcon" class="fas fa-newspaper"></i>
+            <h3 id="modalTitle">Title</h3>
+            <p id="modalDescription">Description will appear here</p>
+            <button class="close-modal-btn" onclick="closeInfoModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Post News Section -->
+    <section class="section" id="postSection">
+        <div class="container">
+            <h2 class="section-title">📝 Share Your Voice</h2>
+            <div class="post-form-card">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>TITLE</label>
+                        <input type="text" id="newsTitle" placeholder="Catchy headline...">
+                    </div>
+                    <div class="form-group">
+                        <label>CATEGORY</label>
+                        <select id="newsCategory">
+                            <option value="latest">Latest News</option>
+                            <option value="politics">Politics & Governance</option>
+                            <option value="business">Business & Economy</option>
+                            <option value="health">Health</option>
+                            <option value="education">Education</option>
+                            <option value="technology">Technology & Innovation</option>
+                            <option value="environment">Environment & Climate</option>
+                            <option value="sports">Sports</option>
+                            <option value="entertainment">Entertainment & Lifestyle</option>
+                            <option value="opinion">Opinion & Analysis</option>
+                            <option value="county">County News</option>
+                            <option value="international">International News</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>THUMBNAIL / IMAGE</label>
+                    <div class="image-upload-area" onclick="document.getElementById('imageInput').click()">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p style="margin-top: 6px; font-size:0.8rem;">Click to upload or take a photo</p>
+                    </div>
+                    <input type="file" id="imageInput" accept="image/*" style="display: none;" onchange="previewImage(this)">
+                    <div class="camera-options">
+                        <button class="camera-btn" onclick="takePhotoFromCamera()"><i class="fas fa-camera"></i> Take Photo</button>
+                        <button class="camera-btn" onclick="document.getElementById('imageInput').click()"><i class="fas fa-folder-open"></i> Choose from Gallery</button>
+                    </div>
+                    <div id="imagePreviewContainer" class="image-preview" style="display: none;">
+                        <img id="imagePreview" src="" alt="Preview">
+                        <button class="remove-image" onclick="removeImage()">✕</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>VERIFICATION SOURCE LINK (Optional)</label>
+                    <input type="url" id="verificationLink" placeholder="https://... paste link to source for verification">
+                </div>
+                <div class="form-group">
+                    <label>STORY / CONTENT</label>
+                    <textarea rows="4" id="newsContent" placeholder="Write your story here..."></textarea>
+                </div>
+                <div class="action-buttons">
+                    <button class="btn btn-primary" onclick="addNewsPost()"><i class="fas fa-paper-plane"></i> Publish Story</button>
+                    <button class="btn btn-outline" onclick="clearPostForm()"><i class="fas fa-eraser"></i> Clear</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Feed Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">📖 The Beacon Stories</h2>
+            <div class="filter-tags">
+                <span class="filter-tag active" onclick="filterNews('all')">All Stories</span>
+                <span class="filter-tag" onclick="filterNews('latest')">Latest</span>
+                <span class="filter-tag" onclick="filterNews('opinion')">Opinion</span>
+                <span class="filter-tag" onclick="filterNews('lifestyle')">Lifestyle</span>
+                <span class="filter-tag" onclick="filterNews('politics')">Politics</span>
+                <span class="filter-tag" onclick="filterNews('business')">Business</span>
+            </div>
+            <div class="news-grid" id="newsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Advertising Section -->
+    <section class="section" style="background: var(--black); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="color: var(--red); margin-bottom: 20px;">Partner With Us</h2>
+            <p style="margin-bottom: 25px; max-width: 700px; margin-left: auto; margin-right: auto;">Reach millions of readers across Kenya and beyond. Advertising and sponsorship opportunities available for brands that value quality journalism.</p>
+            <a href="mailto:advertising@kenyabeaconnews.co.ke" class="btn btn-primary" style="display: inline-block; text-decoration: none;">Contact Sales</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>KENYA BEACON</h3>
+                    <p>"The Light of Reliable News"</p>
+                    <p style="margin-top: 12px; opacity: 0.8; font-size: 0.8rem;">Independent media platform delivering accurate, timely, and credible news across Kenya and beyond.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--red); margin-bottom: 15px;">Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="#" onclick="filterNews('all'); return false;" style="color: white; text-decoration: none; opacity: 0.7;">Home</a></li>
+                        <li><a href="#" onclick="document.getElementById('postSection').scrollIntoView({behavior:'smooth'}); return false;" style="color: white; text-decoration: none; opacity: 0.7;">Post Story</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--red); margin-bottom: 15px;">Connect With Me</h4>
+                    <div class="social-icons-grid">
+                        <a href="https://www.youtube.com/@Beacon-16k" target="_blank" class="social-icon-square"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@kenyabeacon3" target="_blank" class="social-icon-square"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.facebook.com/share/1HdF6fuXYk/" target="_blank" class="social-icon-square"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/kenyabeacon" target="_blank" class="social-icon-square"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/Novalix359773" target="_blank" class="social-icon-square"><i class="fab fa-twitter"></i></a>
+                        <a href="https://whatsapp.com/channel/0029VbBNIOXHLHQaAv1L7i1x" target="_blank" class="social-icon-square"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://kenyabeaconnews.co.ke" target="_blank" class="social-icon-square"><i class="fas fa-globe"></i></a>
+                        <a href="mailto:sheilla@kenyabeaconnews.co.ke" class="social-icon-square"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:+254700877405" class="social-icon-square"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Kenya Beacon News | The Light of Reliable News | Founded by Sheilla Wendy Mwango</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toastMsg" class="toast-msg"></div>
+
+    <script>
+        // Content Types with descriptions
+        const contentTypes = [
+            { icon: "fa-newspaper", title: "Articles / Written Reports", desc: "In-depth analysis and breaking news coverage with comprehensive reporting and expert insights." },
+            { icon: "fa-print", title: "Print Media", desc: "Quality print journalism for wider reach. Our newspaper editions feature curated content." },
+            { icon: "fa-video", title: "Videos", desc: "Visual storytelling and video reports that bring news to life." },
+            { icon: "fa-camera", title: "Photography / Photojournalism", desc: "Powerful images that tell compelling stories." },
+            { icon: "fa-broadcast-tower", title: "Live Streaming", desc: "Real-time coverage of major events as they unfold." },
+            { icon: "fa-podcast", title: "Podcasts / Audio News", desc: "Engaging audio content for on-the-go listeners." },
+            { icon: "fa-chart-line", title: "Infographics & Data Visuals", desc: "Data-driven storytelling made simple and visual." },
+            { icon: "fa-share-alt", title: "Social Media Posts", desc: "Engaging content across all platforms." },
+            { icon: "fa-envelope", title: "Newsletters", desc: "Curated updates delivered to your inbox." }
+        ];
+
+        // News Categories
+        const categoriesWithIcons = [
+            { name: "Breaking News", icon: "bolt", desc: "Real-time updates on urgent and significant events happening now." },
+            { name: "Politics & Governance", icon: "landmark", desc: "In-depth coverage of political developments and government policies." },
+            { name: "Business & Economy", icon: "chart-line", desc: "Market trends, economic analysis, and corporate news." },
+            { name: "Health", icon: "heartbeat", desc: "Medical breakthroughs, public health updates, and wellness tips." },
+            { name: "Education", icon: "graduation-cap", desc: "Updates on schools, universities, and education policies." },
+            { name: "Technology & Innovation", icon: "microchip", desc: "Latest tech trends, digital innovation, and startup ecosystem." },
+            { name: "Environment & Climate", icon: "leaf", desc: "Climate change news, conservation efforts, and sustainability." },
+            { name: "Sports", icon: "futbol", desc: "Sports news, match analyses, and athlete profiles." },
+            { name: "Entertainment & Lifestyle", icon: "film", desc: "Celebrity news, music, movies, fashion, and lifestyle." },
+            { name: "Investigative Reports", icon: "search", desc: "Deep-dive journalism uncovering hidden truths and corruption." },
+            { name: "Opinion & Analysis", icon: "comment-dots", desc: "Expert opinions, editorials, and thoughtful analysis." },
+            { name: "County News", icon: "map-marker-alt", desc: "Local news from Kenya's 47 counties and community stories." },
+            { name: "Youth & Development", icon: "users", desc: "Stories about young people, empowerment, and opportunities." },
+            { name: "International News", icon: "globe", desc: "Global affairs, diplomatic relations, and world events." }
+        ];
+
+        const contentGrid = document.getElementById('contentGrid');
+        contentTypes.forEach(type => {
+            const card = document.createElement('div');
+            card.className = 'horiz-card';
+            card.onclick = () => showInfoModal(type.icon, type.title, type.desc);
+            card.innerHTML = `<i class="fas ${type.icon}"></i><h4>${type.title}</h4>`;
+            contentGrid.appendChild(card);
+        });
+
+        const categoriesGrid = document.getElementById('categoriesGrid');
+        categoriesWithIcons.forEach(category => {
+            const card = document.createElement('div');
+            card.className = 'horiz-card';
+            card.onclick = () => showInfoModal(`fa-${category.icon}`, category.name, category.desc);
+            card.innerHTML = `<i class="fas fa-${category.icon}"></i><h4>${category.name}</h4>`;
+            categoriesGrid.appendChild(card);
+        });
+
+        function showInfoModal(iconClass, title, description) {
+            document.getElementById('modalIcon').className = `fas ${iconClass}`;
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalDescription').textContent = description;
+            document.getElementById('infoModal').style.display = 'flex';
+        }
+
+        function closeInfoModal() {
+            document.getElementById('infoModal').style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('infoModal');
+            if (event.target === modal) closeInfoModal();
+        }
+
+        let newsPosts = [];
+        let userLikes = JSON.parse(localStorage.getItem('kbn_likes') || '{}');
+        let userDislikes = JSON.parse(localStorage.getItem('kbn_dislikes') || '{}');
+        let currentImageData = null;
+
+        function loadNews() {
+            const stored = localStorage.getItem('kenyaBeaconNews_final');
+            if (stored) {
+                newsPosts = JSON.parse(stored);
+            } else {
+                newsPosts = [
+                    { id: Date.now() + 1, title: "Welcome to Kenya Beacon News!", content: "Your trusted source for reliable news across Kenya.", category: "latest", date: new Date().toLocaleString(), author: "Sheilla Wendy Mwango", verificationLink: "", views: 245, likes: 42, dislikes: 3, comments: [], imageData: null },
+                    { id: Date.now() + 2, title: "The Power of Women in Media", content: "Women are breaking barriers and telling stories that matter.", category: "opinion", date: new Date().toLocaleString(), author: "Sheilla Wendy Mwango", verificationLink: "https://www.unesco.org/en/women-media", views: 189, likes: 67, dislikes: 2, comments: [], imageData: null },
+                    { id: Date.now() + 3, title: "Celebrating Kenyan Culture", content: "Our rich heritage deserves to be celebrated worldwide.", category: "lifestyle", date: new Date().toLocaleString(), author: "Sheilla Wendy Mwango", verificationLink: "https://magicalkenya.com", views: 312, likes: 89, dislikes: 1, comments: [], imageData: null }
+                ];
+                saveNews();
+            }
+            renderNews('all');
+        }
+
+        function saveNews() { localStorage.setItem('kenyaBeaconNews_final', JSON.stringify(newsPosts)); }
+
+        function previewImage(input) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    currentImageData = e.target.result;
+                    document.getElementById('imagePreview').src = currentImageData;
+                    document.getElementById('imagePreviewContainer').style.display = 'block';
+                };
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        function takePhotoFromCamera() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.capture = 'environment';
+            input.onchange = function(e) {
+                if (e.target.files && e.target.files[0]) {
+                    const reader = new FileReader();
+                    reader.onload = function(ev) {
+                        currentImageData = ev.target.result;
+                        document.getElementById('imagePreview').src = currentImageData;
+                        document.getElementById('imagePreviewContainer').style.display = 'block';
+                    };
+                    reader.readAsDataURL(e.target.files[0]);
+                }
+            };
+            input.click();
+        }
+
+        function removeImage() {
+            currentImageData = null;
+            document.getElementById('imagePreviewContainer').style.display = 'none';
+            document.getElementById('imagePreview').src = '';
+            document.getElementById('imageInput').value = '';
+        }
+
+        function addNewsPost() {
+            const title = document.getElementById('newsTitle').value.trim();
+            const content = document.getElementById('newsContent').value.trim();
+            const category = document.getElementById('newsCategory').value;
+            const verificationLink = document.getElementById('verificationLink').value.trim();
+            if (!title || !content) { showToast('Please add a title and content!'); return; }
+            const newPost = { id: Date.now(), title, content, category, date: new Date().toLocaleString(), author: "Sheilla Wendy Mwango", verificationLink, views: 0, likes: 0, dislikes: 0, comments: [], imageData: currentImageData };
+            newsPosts.unshift(newPost);
+            saveNews();
+            renderNews(currentFilter);
+            clearPostForm();
+            showToast('✨ News published successfully!');
+        }
+
+        function deletePost(postId) {
+            if (confirm('Delete this news post?')) {
+                newsPosts = newsPosts.filter(p => p.id !== postId);
+                saveNews();
+                renderNews(currentFilter);
+                showToast('Post deleted');
+            }
+        }
+
+        function clearPostForm() {
+            document.getElementById('newsTitle').value = '';
+            document.getElementById('newsContent').value = '';
+            document.getElementById('verificationLink').value = '';
+            document.getElementById('newsCategory').value = 'latest';
+            removeImage();
+        }
+
+        let currentFilter = 'all';
+        function filterNews(category) { currentFilter = category; renderNews(category); updateFilterUI(category); }
+
+        function updateFilterUI(category) {
+            document.querySelectorAll('.filter-tag').forEach(tag => {
+                const tagCat = tag.innerText.toLowerCase().replace('all stories', 'all');
+                tag.classList.toggle('active', tagCat === category || (category === 'all' && tag.innerText === 'All Stories'));
+            });
+        }
+
+        function handleLike(id) {
+            const post = newsPosts.find(p => p.id === id);
+            if (post) {
+                if (userLikes[id]) { post.likes--; delete userLikes[id]; showToast('Like removed'); }
+                else { if (userDislikes[id]) { post.dislikes--; delete userDislikes[id]; } post.likes++; userLikes[id] = true; showToast('💖 You liked this!'); createPopAnimation('💖'); }
+                post.views++; saveNews(); localStorage.setItem('kbn_likes', JSON.stringify(userLikes)); localStorage.setItem('kbn_dislikes', JSON.stringify(userDislikes)); renderNews(currentFilter);
+            }
+        }
+
+        function handleDislike(id) {
+            const post = newsPosts.find(p => p.id === id);
+            if (post) {
+                if (userDislikes[id]) { post.dislikes--; delete userDislikes[id]; showToast('Dislike removed'); }
+                else { if (userLikes[id]) { post.likes--; delete userLikes[id]; } post.dislikes++; userDislikes[id] = true; showToast('🤔 You disliked this'); createPopAnimation('🤔'); }
+                post.views++; saveNews(); localStorage.setItem('kbn_likes', JSON.stringify(userLikes)); localStorage.setItem('kbn_dislikes', JSON.stringify(userDislikes)); renderNews(currentFilter);
+            }
+        }
+
+        function createPopAnimation(emoji) {
+            const div = document.createElement('div'); div.innerHTML = emoji; div.style.position = 'fixed'; div.style.bottom = '80px'; div.style.right = '80px'; div.style.fontSize = '2rem'; div.style.zIndex = '9999'; div.style.animation = 'pop 0.5s ease-out forwards'; div.style.pointerEvents = 'none'; document.body.appendChild(div); setTimeout(() => div.remove(), 500);
+        }
+
+        function toggleComments(id) { const sec = document.getElementById(`comments-${id}`); sec.style.display = sec.style.display === 'none' ? 'block' : 'none'; }
+        function addComment(id) {
+            const input = document.getElementById(`commentInput-${id}`); const text = input.value.trim();
+            if (!text) { showToast('Write a comment first!'); return; }
+            const post = newsPosts.find(p => p.id === id);
+            if (post) { post.comments.push({ text, time: new Date().toLocaleString() }); post.views++; saveNews(); renderNews(currentFilter); showToast('Comment added!'); }
+        }
+        function deleteComment(postId, idx) { const post = newsPosts.find(p => p.id === postId); if (post && post.comments[idx]) { post.comments.splice(idx, 1); saveNews(); renderNews(currentFilter); showToast('Comment deleted'); } }
+        function viewFullStory(id) { const post = newsPosts.find(p => p.id === id); if (post) { post.views++; saveNews(); alert(`📖 ${post.title}\n\n${post.content}\n\n${post.verificationLink ? `\n🔗 Verify: ${post.verificationLink}` : ''}\n\n— ${post.author} | ${post.date}\n👍 ${post.likes} likes | 👎 ${post.dislikes} dislikes | 💬 ${post.comments.length} comments`); renderNews(currentFilter); } }
+
+        function getCategoryIconName(cat) {
+            const icons = { latest: 'fa-newspaper', opinion: 'fa-comment-dots', lifestyle: 'fa-heart', politics: 'fa-landmark', business: 'fa-chart-line', health: 'fa-heartbeat', education: 'fa-graduation-cap', technology: 'fa-microchip', environment: 'fa-leaf', sports: 'fa-futbol', entertainment: 'fa-film', county: 'fa-map-marker-alt', international: 'fa-globe' };
+            return icons[cat] || 'fa-newspaper';
+        }
+
+        function getCategoryLabel(cat) {
+            const labels = { latest: 'Latest News', opinion: 'Opinion', lifestyle: 'Lifestyle', politics: 'Politics', business: 'Business', health: 'Health', education: 'Education', technology: 'Technology', environment: 'Environment', sports: 'Sports', entertainment: 'Entertainment', county: 'County News', international: 'International' };
+            return labels[cat] || cat;
+        }
+
+        function escapeHtml(str) { if (!str) return ''; return String(str).replace(/[&<>]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[m])); }
+        function showToast(msg) { const t = document.getElementById('toastMsg'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3000); }
+        function toggleMenu() { document.getElementById('navMenu').classList.toggle('show'); }
+
+        function renderNews(category) {
+            const grid = document.getElementById('newsGrid');
+            let filtered = category === 'all' ? [...newsPosts] : newsPosts.filter(p => p.category === category);
+            if (!filtered.length) { grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:40px;">✨ No stories yet. Be the first to share your voice! ✨</div>'; return; }
+            grid.innerHTML = filtered.map(post => {
+                const isLiked = userLikes[post.id], isDisliked = userDislikes[post.id];
+                return `<div class="news-card">
+                    <div class="news-image" style="${post.imageData ? `background-image: url('${post.imageData}'); background-size: cover; background-position: center;` : 'background: linear-gradient(135deg, var(--red), #b71c1c);'}">
+                        ${!post.imageData ? `<i class="fas ${getCategoryIconName(post.category)}"></i>` : ''}
+                    </div>
+                    <div class="news-content">
+                        <span class="news-category">${getCategoryLabel(post.category)}</span>
+                        <h3 class="news-title">${escapeHtml(post.title)}</h3>
+                        <p class="news-excerpt">${escapeHtml(post.content.substring(0, 100))}${post.content.length > 100 ? '...' : ''}</p>
+                        <div class="news-meta"><span><i class="fas fa-user"></i> ${escapeHtml(post.author)}</span><span><i class="fas fa-calendar"></i> ${post.date}</span><span><i class="fas fa-eye"></i> ${post.views}</span></div>
+                        ${post.verificationLink ? `<div class="verification-link"><i class="fas fa-check-circle" style="color: #4caf50;"></i><span>Verify:</span><a href="${escapeHtml(post.verificationLink)}" target="_blank">${post.verificationLink.substring(0, 40)}...</a></div>` : ''}
+                        <div class="engagement-stats"><span><i class="fas fa-thumbs-up" style="color: ${isLiked ? '#ff69b4' : '#888'}"></i> ${post.likes}</span><span><i class="fas fa-thumbs-down" style="color: ${isDisliked ? '#ff9800' : '#888'}"></i> ${post.dislikes}</span><span><i class="fas fa-comment"></i> ${post.comments.length}</span></div>
+                        <div class="action-icons-row">
+                            <div class="action-group">
+                                <button class="action-icon like-icon ${isLiked ? 'liked' : ''}" onclick="handleLike(${post.id})"><i class="fas fa-heart"></i> ${isLiked ? 'Liked' : 'Like'}</button>
+                                <button class="action-icon dislike-icon ${isDisliked ? 'disliked' : ''}" onclick="handleDislike(${post.id})"><i class="fas fa-thumbs-down"></i> ${isDisliked ? 'Disliked' : 'Dislike'}</button>
+                                <button class="action-icon" onclick="toggleComments(${post.id})"><i class="fas fa-comment"></i> Comment</button>
+                            </div>
+                            <button class="action-icon delete-icon" onclick="deletePost(${post.id})"><i class="fas fa-trash-alt"></i> Delete</button>
+                        </div>
+                        <div class="comment-section" id="comments-${post.id}" style="display:none;">
+                            <div class="comment-input"><input type="text" id="commentInput-${post.id}" placeholder="Write a comment..."><button onclick="addComment(${post.id})">Post</button></div>
+                            <div class="comments-list">${(post.comments || []).map((c, i) => `<div class="comment-item"><div><span>${escapeHtml(c.text)}</span><br><span style="font-size:0.55rem;">${c.time}</span></div><span class="delete-comment" onclick="deleteComment(${post.id}, ${i})">🗑️</span></div>`).join('')}</div>
+                        </div>
+                        <div class="news-meta"><span><i class="fas fa-share-alt"></i> Share</span><span onclick="viewFullStory(${post.id})" style="cursor:pointer; color:var(--red); font-weight:600;">Read Full →</span></div>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        loadNews();
+    </script>
+</body>
+</html>
